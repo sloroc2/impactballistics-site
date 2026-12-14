@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>Impact Search crawler</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b0d10;color:#e6edf3}
+    body{margin:0;line-height:1.6}
+    main{max-width:760px;margin:0 auto;padding:clamp(1.5rem,6vw,4rem) 1.25rem}
+    h1{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.15}
+    h2{font-size:1.2rem;margin-top:2rem}
+    p,li{color:#c2cbd4}
+    code{overflow-wrap:anywhere;background:#171b20;padding:.15rem .35rem;border-radius:.25rem}
+    a{color:#72c4ff}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Impact Search crawler</h1>
+  <p><strong>PersonalSearchBot</strong> is the crawler for Impact Search, an independent search index operated by Impact Search.</p>
+  <h2>Request identification</h2>
+  <p>Automated requests use this User-Agent:</p>
+  <p><code>PersonalSearchBot/0.6.31 (+https://impactballisticsapp.com/crawler)</code></p>
+  <p>This page is the public crawler identification and contact location.</p>
+  <h2>How crawling works</h2>
+  <ul>
+    <li>Public webpages and feeds may be retrieved to build ordinary search results.</li>
+    <li>Robots directives, page indexing directives, publisher exclusions, persistent URL removals, rate limits, and request pacing are honored.</li>
+    <li>Missing robots.txt is treated as an empty policy. Temporary network, server, rate-limit, and security challenge responses are deferred for later reevaluation.</li>
+    <li>Impact Search does not authenticate to protected content, solve or bypass CAPTCHA/security challenges, or treat an access restriction as permission.</li>
+    <li>Search indexing is separate from full-content redistribution and media caching. Media caching is not enabled by default.</li>
+  </ul>
+  <h2>Contact and removal requests</h2>
+  <p>To report crawler issues, request URL exclusion or removal, or ask about indexing, email <a href="mailto:impactballistics@mail.com">impactballistics@mail.com</a>. Include the affected URL and a short description of the request.</p>
+  <p>Impact Search does not keep query history and does not use advertising or analytics.</p>
+</main>
+</body>
+</html>
